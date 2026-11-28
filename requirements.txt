@@ -1,0 +1,8 @@
+langchain
+langraph
+langchain-groq
+langchain-mcp-adapters
+mcp
+streamlit
+requests
+python-dotenv
